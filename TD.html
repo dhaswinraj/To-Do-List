@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="TD.css">
+  <script src="TD.js"></script>
+</head>
+<body>
+  <div id="boxing">
+    <h1 id="h1">SIMPLE TO-DO LIST</h1>
+
+    <button id="taskBtn" onclick="showTaskSection()">Task</button>
+
+    <div id="taskSection" class="hidden">
+      <input type="text" id="text" placeholder="What is your plan for today"><br>
+      <input type="datetime-local" id="dueTime"><br>
+      <button onclick="add()" id="add">Add</button>
+
+      <div class="btn-section">
+        <button onclick="showSection('allTasks')" class="viewBtn">Pending Tasks</button>
+        <button onclick="showSection('completedTasks')" class="viewBtn">Completed Tasks</button>
+        <button onclick="showSection('deletedTasks')" class="viewBtn">Deleted Tasks</button>
+      </div>
+
+      <div id="allTasks"></div>
+      <div id="completedTasks" class="hidden"></div>
+      <div id="deletedTasks" class="hidden"></div>
+    </div>
+  </div>
+
+  <script src="TD.js"></script>
+</body>
+</html>
